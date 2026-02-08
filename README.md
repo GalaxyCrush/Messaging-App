@@ -1,4 +1,4 @@
-# Project - agisit25-g3
+# Project - Management and Administration of It Infrastructures and Services
 
 ## Project Description
 
